@@ -1,0 +1,9 @@
+[project]
+name = "euroradar"
+version = "0.1.0"
+description = "Interaktywny radar gospodarczy 27 państw UE na danych Eurostatu"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.uv]
+package = false
